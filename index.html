@@ -1,0 +1,514 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Registro de Ofertas Laborales</title>
+    <link rel="stylesheet" href="estilos.css" />
+  </head>
+
+  <body>
+    <h1>Registro Ofertas Laborales</h1>
+    <form action="" id="ofertas_laborales">
+      <h2>Registra tu Oferta Laboral</h2>
+
+      <div class="form-grid">
+        <div class="campo">
+          <label for="analista">Seleccione un Analista:</label>
+          <select id="analista" name="analista" required>
+            <option value="">Seleccione una opción</option>
+            <option value="Adriana Hernández">Adriana Hernández</option>
+            <option value="Alejandro Culma">Alejandro Culma</option>
+            <option value="Carlos Patiño">Carlos Patiño</option>
+            <option value="Daniel Páez">Daniel Páez</option>
+            <option value="Elizabeth Manosalva">Elizabeth Manosalva</option>
+            <option value="Giovanny Puentes">Giovanny Puentes</option>
+            <option value="Ingrid Urquijo">Ingrid Urquijo</option>
+            <option value="Jeison Castillo">Jeison Castillo</option>
+            <option value="Jhoanna Ramírez">Jhoanna Ramírez</option>
+            <option value="Kevin Valencia">Kevin Valencia</option>
+            <option value="Luis Guana">Luis Guana</option>
+            <option value="Luisa Valero">Luisa Valero</option>
+            <option value="Natalia Sierra">Natalia Sierra</option>
+            <option value="Sara López">Sara López</option>
+            <option value="Steven Páez">Steven Páez</option>
+          </select>
+        </div>
+
+        <div class="campo">
+          <label for="empresa">Nombre de la Empresa</label>
+          <input
+            type="text"
+            name="empresa"
+            id="empresa"
+            placeholder="Empresa"
+            required
+          />
+        </div>
+
+        <div class="campo">
+          <label for="salario">Salario</label>
+          <input
+            type="number"
+            name="salario"
+            id="salario"
+            placeholder="Ej: 4500000"
+            step="1"
+            min="0"
+            required
+          />
+        </div>
+
+        <div class="campo">
+          <label for="cargo">Cargo de la Oferta</label>
+          <input
+            type="text"
+            name="cargo"
+            id="cargo"
+            placeholder="Ej: Analista de Datos, Científico de Datos..."
+            required
+          />
+        </div>
+
+        <div class="campo">
+          <label for="modalidad">Modalidad de Trabajo:</label>
+          <select id="modalidad" name="modalidad" required>
+            <option value="">Seleccione una opción</option>
+            <option value="Hibrido">Hibrido</option>
+            <option value="Teletrabajo">Teletrabajo</option>
+            <option value="Presencial">Presencial</option>
+            <option value="No Especifica">No especifica</option>
+          </select>
+        </div>
+
+        <div class="campo">
+          <label for="experiencia">Experiencia Requerida</label>
+          <div class="experiencia-container">
+            <input
+              type="number"
+              id="experiencia"
+              name="experiencia"
+              min="0"
+              max="50"
+              value="0"
+              required
+            />
+            <span>años</span>
+          </div>
+        </div>
+
+        <div class="campo">
+          <label for="idioma">Idioma Requerido</label>
+          <select id="idioma" name="idioma" required>
+            <option value="">Seleccione una opción</option>
+            <option value="No requerido">No requerido</option>
+            <option value="Inglés">Inglés</option>
+            <option value="Portugués">Portugués</option>
+            <option value="Francés">Francés</option>
+            <option value="Alemán">Alemán</option>
+            <option value="Italiano">Italiano</option>
+            <option value="Mandarín">Mandarín</option>
+          </select>
+        </div>
+
+        <div class="campo">
+          <label for="ciudad">Ciudad</label>
+          <select id="ciudad" name="ciudad" required>
+            <option value="" selected disabled>Seleccione una ciudad</option>
+            <option value="Bogotá">Bogotá D.C.</option>
+            <option value="Medellín">Medellín</option>
+            <option value="Cali">Cali</option>
+            <option value="Barranquilla">Barranquilla</option>
+            <option value="Cartagena">Cartagena</option>
+            <option value="Bucaramanga">Bucaramanga</option>
+            <option value="Pereira">Pereira</option>
+            <option value="Manizales">Manizales</option>
+            <option value="Armenia">Armenia</option>
+            <option value="Cúcuta">Cúcuta</option>
+            <option value="Santa Marta">Santa Marta</option>
+            <option value="Villavicencio">Villavicencio</option>
+            <option value="Ibagué">Ibagué</option>
+            <option value="Pasto">Pasto</option>
+            <option value="Montería">Montería</option>
+            <option value="Neiva">Neiva</option>
+            <option value="Sincelejo">Sincelejo</option>
+            <option value="Valledupar">Valledupar</option>
+            <option value="Tunja">Tunja</option>
+            <option value="Popayán">Popayán</option>
+            <option value="Fuera de Colombia">Fuera de Colombia</option>
+          </select>
+        </div>
+
+        <div class="campo">
+          <label for="nivel">Nivel</label>
+          <select id="nivel" name="nivel" required>
+            <option value="Junior">Junior</option>
+            <option value="Middle">Middle</option>
+            <option value="Senior">Senior</option>
+            <option value="No Especifica">No Especifica</option>
+          </select>
+        </div>
+      </div>
+
+      <h4>Seleccione las Tecnologías para la Oferta</h4>
+
+      <div class="tecnologias">
+        <div class="tecnologia-item">
+          <input type="checkbox" id="sql" name="tecnologias" value="SQL" />
+          <label for="sql">SQL</label>
+        </div>
+
+        <div class="tecnologia-item">
+          <input type="checkbox" id="mysql" name="tecnologias" value="MySQL" />
+          <label for="mysql">MySQL</label>
+        </div>
+
+        <div class="tecnologia-item">
+          <input
+            type="checkbox"
+            id="postgresql"
+            name="tecnologias"
+            value="PostgreSQL"
+          />
+          <label for="postgresql">PostgreSQL</label>
+        </div>
+
+        <div class="tecnologia-item">
+          <input
+            type="checkbox"
+            id="oracle"
+            name="tecnologias"
+            value="Oracle"
+          />
+          <label for="oracle">Oracle</label>
+        </div>
+
+        <div class="tecnologia-item">
+          <input
+            type="checkbox"
+            id="snowflake"
+            name="tecnologias"
+            value="Snowflake"
+          />
+          <label for="snowflake">Snowflake</label>
+        </div>
+
+        <div class="tecnologia-item">
+          <input
+            type="checkbox"
+            id="bigquery"
+            name="tecnologias"
+            value="BigQuery"
+          />
+          <label for="bigquery">BigQuery</label>
+        </div>
+
+        <div class="tecnologia-item">
+          <input
+            type="checkbox"
+            id="python"
+            name="tecnologias"
+            value="Python"
+          />
+          <label for="python">Python</label>
+        </div>
+
+        <div class="tecnologia-item">
+          <input type="checkbox" id="r" name="tecnologias" value="R" />
+          <label for="r">R</label>
+        </div>
+
+        <div class="tecnologia-item">
+          <input
+            type="checkbox"
+            id="pandas"
+            name="tecnologias"
+            value="Pandas"
+          />
+          <label for="pandas">Pandas</label>
+        </div>
+
+        <div class="tecnologia-item">
+          <input type="checkbox" id="numpy" name="tecnologias" value="NumPy" />
+          <label for="numpy">NumPy</label>
+        </div>
+
+        <div class="tecnologia-item">
+          <input
+            type="checkbox"
+            id="pyspark"
+            name="tecnologias"
+            value="PySpark"
+          />
+          <label for="pyspark">PySpark</label>
+        </div>
+
+        <div class="tecnologia-item">
+          <input type="checkbox" id="etl" name="tecnologias" value="ETL" />
+          <label for="etl">ETL</label>
+        </div>
+
+        <div class="tecnologia-item">
+          <input
+            type="checkbox"
+            id="datawarehouse"
+            name="tecnologias"
+            value="Data Warehouse"
+          />
+          <label for="datawarehouse">Data Warehouse</label>
+        </div>
+
+        <div class="tecnologia-item">
+          <input
+            type="checkbox"
+            id="powerbi"
+            name="tecnologias"
+            value="Power BI"
+          />
+          <label for="powerbi">Power BI</label>
+        </div>
+
+        <div class="tecnologia-item">
+          <input
+            type="checkbox"
+            id="tableau"
+            name="tecnologias"
+            value="Tableau"
+          />
+          <label for="tableau">Tableau</label>
+        </div>
+
+        <div class="tecnologia-item">
+          <input
+            type="checkbox"
+            id="looker"
+            name="tecnologias"
+            value="Looker Studio"
+          />
+          <label for="looker">Looker Studio</label>
+        </div>
+
+        <div class="tecnologia-item">
+          <input type="checkbox" id="excel" name="tecnologias" value="Excel" />
+          <label for="excel">Excel</label>
+        </div>
+
+        <div class="tecnologia-item">
+          <input
+            type="checkbox"
+            id="powerquery"
+            name="tecnologias"
+            value="Power Query"
+          />
+          <label for="powerquery">Power Query</label>
+        </div>
+
+        <div class="tecnologia-item">
+          <input
+            type="checkbox"
+            id="powerpivot"
+            name="tecnologias"
+            value="Power Pivot"
+          />
+          <label for="powerpivot">Power Pivot</label>
+        </div>
+
+        <div class="tecnologia-item">
+          <input
+            type="checkbox"
+            id="matplotlib"
+            name="tecnologias"
+            value="Matplotlib"
+          />
+          <label for="matplotlib">Matplotlib</label>
+        </div>
+
+        <div class="tecnologia-item">
+          <input
+            type="checkbox"
+            id="seaborn"
+            name="tecnologias"
+            value="Seaborn"
+          />
+          <label for="seaborn">Seaborn</label>
+        </div>
+
+        <div class="tecnologia-item">
+          <input type="checkbox" id="aws" name="tecnologias" value="AWS" />
+          <label for="aws">AWS</label>
+        </div>
+
+        <div class="tecnologia-item">
+          <input
+            type="checkbox"
+            id="azuredatafactory"
+            name="tecnologias"
+            value="Azure Data Factory"
+          />
+          <label for="azuredatafactory">Azure Data Factory</label>
+        </div>
+
+        <div class="tecnologia-item">
+          <input
+            type="checkbox"
+            id="azuresynapse"
+            name="tecnologias"
+            value="Azure Synapse"
+          />
+          <label for="azuresynapse">Azure Synapse</label>
+        </div>
+
+        <div class="tecnologia-item">
+          <input type="checkbox" id="otra" name="tecnologias" value="Otra" />
+          <label for="otra">Otra</label>
+        </div>
+
+        <div class="campo" id="otraTecnologiaCampo" style="display: none">
+          <label for="otraTecnologia">Especifique otra tecnología</label>
+          <input
+            type="text"
+            id="otraTecnologia"
+            placeholder="Escriba la tecnología"
+          />
+        </div>
+      </div>
+
+      <textarea
+        id="detalles"
+        name="detalles"
+        placeholder="Detalles adicionales"
+      ></textarea>
+
+      <input
+        type="url"
+        id="enlace"
+        name="enlace"
+        placeholder="Enlace de la Oferta con https://..."
+        required
+      />
+
+      <button type="submit">Registrar Datos</button>
+    </form>
+
+    <script>
+      /* Parte funcional del formulario */
+
+      const form = document.getElementById("ofertas_laborales");
+
+      const checkboxOtra = document.getElementById("otra");
+      const campoOtra = document.getElementById("otraTecnologiaCampo");
+      const inputOtra = document.getElementById("otraTecnologia");
+
+      /* =========================
+     FORMATEAR TEXTO
+  ========================= */
+      function formatearTexto(texto) {
+        return texto.trim();
+      }
+
+      /* =========================
+     MOSTRAR / OCULTAR OTRA
+  ========================= */
+      checkboxOtra.addEventListener("change", function () {
+        if (this.checked) {
+          campoOtra.style.display = "block";
+          inputOtra.setAttribute("required", "true");
+        } else {
+          campoOtra.style.display = "none";
+          inputOtra.removeAttribute("required");
+          inputOtra.value = "";
+        }
+      });
+
+      /* =========================
+     ENVIAR FORMULARIO
+  ========================= */
+      form.addEventListener("submit", async function (e) {
+        e.preventDefault();
+
+        const tecnologiasSeleccionadas = [];
+
+        document
+          .querySelectorAll('.tecnologias input[type="checkbox"]:checked')
+          .forEach((checkbox) => {
+            if (checkbox.value !== "Otra") {
+              tecnologiasSeleccionadas.push(checkbox.value);
+            }
+          });
+
+        /* agregar tecnología personalizada */
+        if (checkboxOtra.checked && inputOtra.value.trim() === "") {
+          alert("Debe escribir el nombre de la tecnología.");
+
+          return;
+        }
+
+        if (checkboxOtra.checked && inputOtra.value.trim() !== "") {
+          const nuevaTecnologia = formatearTexto(inputOtra.value);
+
+          const existe = tecnologiasSeleccionadas.some(
+            (tecnologia) =>
+              tecnologia.toLowerCase() === nuevaTecnologia.toLowerCase(),
+          );
+
+          if (!existe) {
+            tecnologiasSeleccionadas.push(nuevaTecnologia);
+          }
+        }
+
+        /* validar al menos una tecnología */
+        if (tecnologiasSeleccionadas.length === 0) {
+          alert("Debe seleccionar al menos una tecnología.");
+          return;
+        }
+
+        const oferta = {
+          analista: document.getElementById("analista").value,
+          empresa: document.getElementById("empresa").value,
+          salario: Number(document.getElementById("salario").value),
+          cargo: document.getElementById("cargo").value,
+          modalidad: document.getElementById("modalidad").value,
+          experiencia: Number(document.getElementById("experiencia").value),
+          idioma: document.getElementById("idioma").value,
+          ciudad: document.getElementById("ciudad").value,
+          nivel: document.getElementById("nivel").value,
+          detalles: document.getElementById("detalles").value,
+          enlace: document.getElementById("enlace").value,
+          tecnologias: tecnologiasSeleccionadas,
+        };
+
+        try {
+          const respuesta = await fetch(
+            "http://localhost:3000/guardar/ofertas",
+            {
+              method: "POST",
+              headers: {
+                "Content-Type": "application/json",
+              },
+              body: JSON.stringify(oferta),
+            },
+          );
+
+          const resultado = await respuesta.json();
+
+          if (!respuesta.ok) {
+            alert(resultado.mensaje);
+            return;
+          }
+
+          alert(resultado.mensaje);
+
+          form.reset();
+
+          campoOtra.style.display = "none";
+
+          inputOtra.value = "";
+        } catch (error) {
+          console.error(error);
+
+          alert("No fue posible registrar la oferta.");
+        }
+      });
+    </script>
+  </body>
+</html>
